@@ -27,23 +27,6 @@ export class UserService {
 
 
 
-  // transferMoneyByMobile(
-  //   senderId: number,
-  //   receiverMobile: string,
-  //   amount: number
-  // ): Observable<any> {
-  //   return this.http.post(`${this.apiUrl}/transfer`, {
-  //     senderId,
-  //     receiverMobile,
-  //     amount,
-  //   });
-  // }
-
-
-
-  // isBrowser(): boolean {
-  //   return typeof window !== 'undefined';
-  // }
 
 
 
@@ -137,24 +120,5 @@ setUsername(username: string | null) {
     return this.http.get(`${this.apiUrl}/${userId}`);
   }
 
-  // getAllUsers(): Observable<any[]> {
-  //   return this.http.get<any[]>(`${this.apiUrl}/get-all-users`).pipe(
-  //     catchError((error) => {
-  //       console.error('Error fetching users:', error); // Log the error in the console
-  //       return throwError(() => new Error(error.error || 'Failed to fetch users.'));
-  //     })
-  //   );
-  // }
-  
-  // transferMoney(transactionData: any) {
-  //   return this.http.post(`${this.apiUrl}/transfer`, transactionData, {
-  //     headers: new HttpHeaders({ 'Content-Type': 'application/json' }),
-  //   }).pipe(
-  //     catchError((error) => {
-  //       console.error('Error during money transfer:', error);
-  //       const errorMsg = error.error || 'Transaction failed.';
-  //       return throwError(() => new Error(errorMsg));
-  //     })
-  //   );
-  // }
+ 
 }

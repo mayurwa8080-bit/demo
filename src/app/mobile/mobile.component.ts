@@ -116,29 +116,7 @@ export class MobileComponent {
 
 
 
-  // onTransferMoney(): void {
-  //   if (!this.pin || this.pin !== '1234') {
-  //     this.message = 'Invalid PIN. Transaction cancelled.';
-  //     return;
-  //   }
-
-  //   this.transactionService.transferMoneyByMobile(this.senderId!, this.receiverMobile, this.amount).subscribe({
-  //     next: (response: any) => {
-  //       if (response && response.status === 'success') {
-  //         this.message = response.message || 'Transaction successful!';
-  //         this.resetForm();
-  //       } else if (response.status === 'FAILED') {
-  //         this.message = response.message || 'Transaction failed due to insufficient funds.';
-  //         this.router.navigate(['/failed']); // Redirect to the failed page
-  //       }
-  //     },
-  //     error: (error: HttpErrorResponse) => {
-  //       const backendMessage = error.error?.message;
-  //       this.message = backendMessage || 'Transaction failed due to an error.';
-  //       this.router.navigate(['/failed']); // Redirect to the failed page
-  //     },
-  //   });
-  // }
+  
 
 
 

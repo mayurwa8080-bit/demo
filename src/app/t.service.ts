@@ -1,26 +1,6 @@
 
 
 
-// import { Injectable } from '@angular/core';
-// import { HttpClient } from '@angular/common/http';
-// import { Observable } from 'rxjs';
-
-// @Injectable({
-//   providedIn: 'root'
-// })
-// export class TService {
-//   private apiUrl = 'http://localhost:8083/api/transactions/transfer'; // Backend API URL
-
-//   constructor(private http: HttpClient) {}
-
-//   transferMoneyByMobile(senderId: number, receiverMobile: string, amount: number): Observable<any> {
-//     const requestPayload = { senderId, receiverMobile, amount };
-//     return this.http.post<any>(this.apiUrl, requestPayload);
-//   }
-// }
-
-
-
 
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';

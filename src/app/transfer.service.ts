@@ -20,24 +20,4 @@ export class TransferService {
   }
 }
 
-// import { Injectable } from '@angular/core';
-// import { HttpClient } from '@angular/common/http';
-// import { catchError, throwError } from 'rxjs';
 
-// @Injectable({
-//   providedIn: 'root',
-// })
-// export class TransferService {
-//   private apiUrl = 'http://localhost:8083/api/payments'; // URL of your backend API for payments
-
-//   constructor(private http: HttpClient) {}
-
-//   processPayment(paymentData: any) {
-//     return this.http.post(`${this.apiUrl}/process`, paymentData).pipe(
-//       catchError((error) => {
-//         console.error('Error processing payment:', error);
-//         return throwError(() => new Error(error.error || 'Payment failed.'));
-//       })
-//     );
-//   }
-// }
