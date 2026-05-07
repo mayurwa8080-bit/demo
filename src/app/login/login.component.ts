@@ -18,7 +18,7 @@ declare const gapi: any;
 export class LoginComponent  {
   loginModel = { email: '', password: '' };
   errorMessage: string | null = null;
-  private clientId = '44887578a.googleusercontent.com'; 
+  private clientId = '4887678a.googleusercontent.com'; 
 
   constructor(private userService: UserService, private router: Router) {}
 
